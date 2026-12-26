@@ -1,0 +1,29 @@
+{
+ "key": "mood",
+ "name": "Ánimo",
+ "description": "Cómo te sientes",
+ "mode": "POINT",
+ "quickLog": false,
+ "fields": [
+  {
+   "key": "mood",
+   "name": "Ánimo",
+   "type": "RATING",
+   "scale": 5,
+   "required": true
+  },
+  {
+   "key": "felt",
+   "name": "Sensación",
+   "type": "MULTI_SELECT",
+   "options": [
+    "Calma",
+    "Cansancio",
+    "Ansiedad",
+    "Energía",
+    "Tristeza",
+    "Alegría"
+   ]
+  }
+ ]
+}

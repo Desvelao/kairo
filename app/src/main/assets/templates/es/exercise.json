@@ -1,0 +1,34 @@
+{
+ "key": "exercise",
+ "name": "Ejercicio",
+ "description": "Entrenamientos",
+ "mode": "DURATION",
+ "quickLog": true,
+ "fields": [
+  {
+   "key": "kind",
+   "name": "Tipo",
+   "type": "SINGLE_SELECT",
+   "options": [
+    "Cardio",
+    "Fuerza",
+    "Flexibilidad",
+    "Otro"
+   ],
+   "defaultOption": "Cardio"
+  },
+  {
+   "key": "distance",
+   "name": "Distancia",
+   "type": "NUMBER",
+   "unit": "km",
+   "decimals": 1
+  },
+  {
+   "key": "effort",
+   "name": "Esfuerzo",
+   "type": "RATING",
+   "scale": 5
+  }
+ ]
+}

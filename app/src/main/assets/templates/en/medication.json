@@ -1,0 +1,20 @@
+{
+ "key": "medication",
+ "name": "Medication",
+ "description": "Doses taken",
+ "mode": "POINT",
+ "quickLog": true,
+ "fields": [
+  {
+   "key": "medicine",
+   "name": "Medicine",
+   "type": "TEXT"
+  },
+  {
+   "key": "dose",
+   "name": "Dose",
+   "type": "NUMBER",
+   "unit": "mg"
+  }
+ ]
+}

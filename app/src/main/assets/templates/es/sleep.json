@@ -1,0 +1,15 @@
+{
+ "key": "sleep",
+ "name": "Sueño",
+ "description": "Tiempo dormido",
+ "mode": "DURATION",
+ "quickLog": true,
+ "fields": [
+  {
+   "key": "quality",
+   "name": "Calidad",
+   "type": "RATING",
+   "scale": 5
+  }
+ ]
+}

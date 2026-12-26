@@ -1,0 +1,15 @@
+{
+ "key": "sleep",
+ "name": "Sleep",
+ "description": "Time asleep",
+ "mode": "DURATION",
+ "quickLog": true,
+ "fields": [
+  {
+   "key": "quality",
+   "name": "Quality",
+   "type": "RATING",
+   "scale": 5
+  }
+ ]
+}

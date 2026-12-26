@@ -1,0 +1,40 @@
+services:
+  dev:
+    build:
+      context: .
+      target: dev
+    image: android-dev
+    user: "${UID:-1000}:${GID:-1000}"
+    network_mode: host          # lets the container's adb reach a host emulator (Linux only)
+    environment:
+      - HOME=/gradle
+      # App parameters (all optional; neutral defaults live in the Gradle build)
+      - APP_NAME
+      - APP_ID
+      - APP_URL
+      - APP_VERSION_NAME
+      - APP_VERSION_CODE
+      - SIGNING_KEYSTORE
+      - SIGNING_STORE_PASSWORD
+      - SIGNING_KEY_ALIAS
+      - SIGNING_KEY_PASSWORD
+    volumes:
+      - .:/workspace
+      - gradle-cache:/gradle
+
+  # Headless emulator for `make screenshots`. No network: it needs none, and it never touches the host's adb.
+  emulator:
+    profiles: ["screenshots"]
+    build:
+      context: .
+      target: emulator
+    image: event-scope-emulator
+    user: "${UID:-1000}:${GID:-1000}"
+    init: true
+    network_mode: none
+    devices:
+      - /dev/kvm
+    volumes:
+      - .:/workspace
+volumes:
+  gradle-cache:

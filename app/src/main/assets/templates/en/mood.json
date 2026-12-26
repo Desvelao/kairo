@@ -1,0 +1,29 @@
+{
+ "key": "mood",
+ "name": "Mood",
+ "description": "How you feel",
+ "mode": "POINT",
+ "quickLog": false,
+ "fields": [
+  {
+   "key": "mood",
+   "name": "Mood",
+   "type": "RATING",
+   "scale": 5,
+   "required": true
+  },
+  {
+   "key": "felt",
+   "name": "Felt",
+   "type": "MULTI_SELECT",
+   "options": [
+    "Calm",
+    "Tired",
+    "Anxious",
+    "Energetic",
+    "Sad",
+    "Happy"
+   ]
+  }
+ ]
+}
